@@ -1,0 +1,19 @@
+{
+  "status": "done",
+  "feature": "",
+  "entry_url": "",
+  "scenario_status": "blocked",
+  "load_metrics": {
+    "lcp_ms": 0,
+    "cls": 0,
+    "inp_ms": 0,
+    "requests": 0
+  },
+  "interaction_metrics": {
+    "max_inp_ms": 0,
+    "forced_reflow_ms": 0,
+    "long_tasks": 0
+  },
+  "confirmed_issues": 0,
+  "blocked_reasons": []
+}

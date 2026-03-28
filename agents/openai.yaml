@@ -1,0 +1,4 @@
+interface:
+  display_name: "DevTools Audit"
+  short_description: "Run evidence-based Chrome DevTools audit phases"
+  default_prompt: "Use $devtools-audit to inspect a web app through Google Chrome DevTools MCP, run the relevant audit phases, and produce prioritized findings."

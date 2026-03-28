@@ -1,0 +1,37 @@
+{
+  "status": "done",
+  "profiles": {
+    "desktop": {
+      "runs": 3,
+      "median": {
+        "lcp_ms": 0,
+        "cls": 0,
+        "inp_ms": 0,
+        "requests": 0
+      }
+    },
+    "mobile": {
+      "runs": 3,
+      "setup": {
+        "viewport": "390x844",
+        "cpu_throttling": "4x",
+        "network": "Slow 4G"
+      },
+      "median": {
+        "lcp_ms": 0,
+        "cls": 0,
+        "inp_ms": 0,
+        "requests": 0
+      }
+    }
+  },
+  "budgets": {
+    "desktop_lcp_pass": false,
+    "desktop_cls_pass": false,
+    "desktop_inp_pass": false,
+    "mobile_lcp_pass": false,
+    "mobile_cls_pass": false,
+    "mobile_inp_pass": false
+  },
+  "top_risks": []
+}

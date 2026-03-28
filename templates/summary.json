@@ -1,0 +1,22 @@
+{
+  "status": "done",
+  "critical": 0,
+  "high": 0,
+  "mobile_issues": 0,
+  "top_fixes": [],
+  "quality": {
+    "accessibility_score": 0,
+    "seo_score": 0,
+    "best_practices_score": 0,
+    "accessibility_issues": 0,
+    "seo_issues": 0
+  },
+  "snapshot": {
+    "desktop_budget_pass": false,
+    "mobile_budget_pass": false
+  },
+  "feature": {
+    "name": "",
+    "status": "not_run"
+  }
+}
